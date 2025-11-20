@@ -1,0 +1,16 @@
+#a101 {
+        color:red ;
+        background-color: aqua;
+    }
+    h3 {
+        color:darkgreen;
+    }
+    .abc {
+        color: deeppink;
+    }
+    *{
+       background-color: coral;
+    }
+    h1,h5 {
+        color: rgb(2, 85, 121);
+    }
